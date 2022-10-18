@@ -1,0 +1,67 @@
+HISTÓRIAS DE USUÁRIOS
+Truco
+Nomes: João Henrique Salles Rocha, Lucas Marques Bretas, 
+              Arthur Navarro Bessa, Thiago Valcácio de Assis
+
+—---
+Um grupo de 4 amigos gostaria de jogar uma versão de truco mineiro no meio virtual, através da mesma interface, sendo as duplas definidas previamente:
+
+Regra básica:
+
+Ele quer que o jogo seja totalmente limpo, ou seja, impossibilite mecanismos de roubo ou trapaça.
+
+Valores das cartas:
+O valor das cartas seja adequado às regras do jogo sequência, em ordem crescente: 4, 5, 6, 7, Q, J, K, A, 2, 3 e manilhas (7 de ouros, Ás de espadas, 7 de copas e 4 de paus).
+
+            Critério de Início de uma partida:
+O número de pontos das duas duplas precisa iniciar em 0.
+O programa inicia lendo os nomes dos jogadores, de forma que cada que os dois primeiros nomes formam uma dupla e os dois últimos, formam a outra.
+
+Critério do início de uma rodada:
+
+Para iniciar cada rodada, o programa deve direcionar a cada jogador 3 cartas, de forma aleatória, imprimindo na tela; “Jogador 1” e suas respectivas cartas, passando por todos os jogadores. É necessário que após um tempo, ou através de algum comando, as cartas fiquem ocultas de forma que os jogadores não consigam ver as cartas uns dos outros.
+Cada rodada é formada por uma melhor de 3 sets, em que vence cada set a dupla referente ao jogador que apresentou a carta de maior valor.
+
+           Critério de valor de cada rodada:
+
+Inicialmente, a rodada vale 2 pontos, sendo que o usuário que estiver em sua vez poderá optar por uma das seguintes opções para aumentar o valor da rodada.
+Truco: a rodada passa a valer 4 pontos, se aceito pelo adversário. Caso recusado, a rodada termina com 2 pontos para o jogador que pediu o Truco.
+Seis: a rodada passa a valer 8 pontos, se aceito pelo adversário. Caso recusado, a rodada termina com 4 pontos para o jogador que pediu o Truco. Só poderá ser usado esse recurso se um jogador de outra dupla já houver pedido um truco e este for aceito.
+Nove: a rodada passa a valer 10 pontos, se aceito pelo adversário. Caso recusado, a rodada termina com 8 pontos para o jogador que pediu o Truco. Só poderá ser usado esse recurso se um jogador de outra dupla já houver pedido um seis e este for aceito.
+Doze: a rodada passa a valer 12 pontos, se aceito pelo adversário. Caso recusado, a rodada termina com 10 pontos para o jogador que pediu o Truco. Só poderá ser usado esse recurso se um jogador de outra dupla já houver pedido um nove e este for aceito.
+
+
+    Critério do fim de uma rodada:
+
+Vence a rodada, somando assim os respectivos pontos que ela valia ao placar, a dupla que vencer 2 dos 3 sets, sendo que se os dois primeiros sets foram vencidos pela mesma equipe, a rodada acaba e se inicia uma outra.
+Ao final de cada rodada o placar deverá ser atualizado referente aos pontos que a equipe obteve. 
+
+
+Critério de desempate (10x10) “Mão de Ferro”:
+
+Quando alguma das duas duplas estiver com 10 pontos, a chamada mão de dez, o jogo automaticamente fica sem a opção TRUCO uma vez que segundo as regras do jogo isso é impossível.
+Ele quer que, quando o jogo esteja empatado em 10 a 10 o jogo entre no modo mão de ferro, ou seja, nenhum jogador tem acesso às cartas apenas jogando-as no "escuro".
+
+
+
+
+
+Critério para rotatividade das jogadas:
+
+Na primeira rodada do jogo, o Jogador 1 deverá começar, seguindo pelo 2, 3 e 4. 
+Dentro de cada rodada o jogador que venceu o set deverá começar o set seguinte.
+Na rodada subsequente o jogador 2 deverá iniciar, em seguida o 3 e por fim o 4, antes do jogador 1 começar a rodada novamente.
+Em todas os sets a ordem (com exceção de quem irá iniciar a rodada) é a mesma, isto é: 1 - 2 - 3 - 4 - 1 - 2 - 3 …. A ordenação ocorre no sentido anti-horário.
+
+Critério de desempate da rodada:
+
+Em caso de empate do segundo ou terceiro set, a dupla que tiver ganho o primeiro set do jogo, vence a rodada.
+Em caso de empate no primeiro set, a rodada fica “cangada”, nesse caso,  vence a rodada inteira a dupla cujo jogador apresentar a maior carta no segundo set.
+
+Critério para “Mão de 10”
+Ao receber as cartas, a dupla que possui 10 pontos tem a possibilidade de visualizar as cartas de seu parceiro.
+
+    Critério de Fim de uma partida:
+
+A partida acaba quando a primeira dupla atingir o somatório de 12 pontos, nesse caso, o programa indicará a dupla vencedora.
+Ao fim de um jogo completo, a dupla derrotada deverá ter a opção de pedir revanche ou apenas deixar o programa
